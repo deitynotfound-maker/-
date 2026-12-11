@@ -174,8 +174,8 @@
 <div class="container">
   <div class="screen active" id="screen-start">
     <span class="badge">Секретный уровень ✨</span>
-    <h1>Привет, Викуся! ❤️</h1>
-    <p>Я сделал для тебя небольшой космический квест. Ответь на 3 вопроса о нас, чтобы открыть главный сюрприз.</p>
+    <h1>Привет, писечка! ❤️</h1>
+    <p>Я сделал для тебя небольшой квест. Ответь на 3 вопроса о нас, чтобы открыть купончик.</p>
     <button class="btn" onclick="startQuiz()">Начать квест ✨</button>
   </div>
 
@@ -307,8 +307,8 @@
       if (count > 0) {
         nextBtn.classList.remove("hidden");
         document.getElementById("hint-text").textContent = count === q.options.length
-          ? "Да, абсолютно всё из этого! 💚"
-          : "Можешь отметить остальные или нажать «Дальше» 💚";
+          ? "Да, абсолютно всё из этого! "
+          : "Можешь отметить остальные или нажать «Дальше» ";
       } else {
         nextBtn.classList.add("hidden");
         document.getElementById("hint-text").textContent = "Подсказка: можно выбрать все варианты ✨";
